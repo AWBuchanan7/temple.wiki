@@ -1,3 +1,3 @@
 Welcome to the Temple wiki!
 
-This is a WIP, there's more to come!
+You can read about our project objectives [here](https://github.com/AWBuchanan7/Temple/wiki/Project-Objectives).

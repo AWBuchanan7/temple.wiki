@@ -16,4 +16,4 @@ You'll also likely want to look into your ".../Project64/Scripts/Config/" direct
  * "draw_distance_enhance": accepts values of true or false. True will boost the draw distance for some objects in the game (meaning you can see them from further away than usual). Default is "true".
 
 ## Running Temple
-Once the Temple files have been installed to your Scripts directory and you've configured Temple properly you should find that "ModLoader.js" is available under Project64's 'Debugger' menu's 'Scripts' option. Right-click on "ModLoader.js" and select 'Run'. ModLoader will import and register Temple and then load any mods that it __have already been configured__ in ModLoader.js.
+Once the Temple files have been installed to your Scripts directory and you've configured Temple properly you should find that "ModLoader.js" is available under Project64's 'Debugger' menu's 'Scripts' option. Right-click on "ModLoader.js" and select 'Run'. ModLoader will import and register Temple and then load any mods that __have already been configured__ in ModLoader.js.

@@ -5,7 +5,7 @@ You can download the Nightly Project64 Installer (which includes the very highly
 Once installed, take a look into Project64's advanced settings (these may be hidden by default) and enable the debugger, as this also enables the debugger's scripting engine which Temple uses.
 
 ## Installation
-Once you have the latest Project64, include the built Temple files (you can get the latest release build from our [Releases page](https://github.com/AWBuchanan7/Temple/releases)) in your ".../Project64/Scripts/" directory, you might have to create this directory if it's not already there!
+Once you have the latest Project64, include the built Temple files (you can get the latest release build from our [Releases page](https://github.com/moon-raccoon-mods/Temple/releases)) in your ".../Project64/Scripts/" directory, you might have to create this directory if it's not already there!
 
 ## Configuration
 You'll need to some configuration for your first time run of Temple:

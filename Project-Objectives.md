@@ -9,4 +9,4 @@ Temple currently targets the NTSC 1.0 version of Ocarina of Time. Though support
 ### ModLoader
 Currently the ModLoader (defined in the "./ModLoader.js" file) statically loads the CameraController.mod and DisplayAmplify.mod that are in "./ExampleMods/" and runs them in an unending loop. Going forward, the goal is for the ModLoader to be more dynamic, loading any mods present in Project64's "./Scripts/Mods/" or "./Scripts/ExampleMods/" directories.
 
-Read more about the ModLoader [here](https://github.com/AWBuchanan7/Temple/wiki/ModLoader.js).
+Read more about the ModLoader [here](https://github.com/moon-raccoon-mods/Temple/wiki/ModLoader.js).

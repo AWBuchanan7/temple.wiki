@@ -1,8 +1,11 @@
 ## Prerequisites
-Currently, you'll need to build the latest version of [Project64](https://github.com/project64/project64) yourself as their most recent public release does not feature the functionality required by Temple. If you happen to be a [Patreon supporter for Project64](https://www.pj64-emu.com/nightly-builds), they offer these development builds pre-built for you as well.
+
+You can download the Nightly Project64 Installer (which includes the very highly recommended plugins Angrylion-RDP-Plus and GLideN64) [here](https://64dd.org/downloads.html).
+
+Make sure you go into Project64's advanced settings and enable the debugger (this also enables the debugger's scripting engine which Temple uses).
 
 ## Installation
-Once you have the latest Project64, include the built Temple files (you can get the latest release build from our [Releases page](https://github.com/AWBuchanan7/Temple/releases)) in your ".../Project64/Scripts/" directory.
+Once you have the latest Project64, include the built Temple files (you can get the latest release build from our [Releases page](https://github.com/AWBuchanan7/Temple/releases)) in your ".../Project64/Scripts/" directory, you might have to create this directory if it's not already there!
 
 ## Configuration
 You'll need to some configuration for your first time run of Temple:
